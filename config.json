@@ -1,21 +1,40 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
-    "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
-    "bizNo": "",
-    "address": "",
+    "name": "부동산숲공인중개사사무소",
+    "ceo": "이남연",
+    "position": "대표 이남연",
+    "phone": "042-221-3600",
+    "mobile": "01034353825",
+    "regNo": "중구 -1211",
+    "bizNo": "314-07-52823",
+    "address": "대전광역시 중구 계백로1716번길 40,상가동 102호(문화동,문화마을아파트)",
     "kakao": "",
     "slogan": "",
     "callMobile": true,
-    "logo": "",
-    "photo": ""
+    "logo": "KakaoTalk_20261216_105525202.jpg",
+    "photo": "KakaoTalk_20260501_170903091.jpg"
   },
-  "area": "",
-  "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "area": "문화",
+  "color": "#1fd154",
+  "regions": [
+    {
+      "code": "30140",
+      "name": "대전 중구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "문화",
+      "code": "30140",
+      "dongs": [
+        "문화동"
+      ]
+    }
+  ],
+  "news": {
+    "extra": [
+      "문화마을아파트",
+      "서대전네거리"
+    ]
+  }
 }
